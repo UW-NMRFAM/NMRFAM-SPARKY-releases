@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use NMRFAM-Sparky in your research, please cite the following paper."
+title: "NMRFAM-Sparky"
+abstract: "A graphical program for the analysis of multidimensional NMR spectra."
+type: software
+version: "1.470 (Sparky 3.196)"
+authors:
+  - name: "NMRFAM, University of Wisconsin-Madison"
+repository-code: "https://github.com/UW-NMRFAM/NMRFAM-SPARKY-releases"
+preferred-citation:
+  type: article
+  title: "NMRFAM-SPARKY: enhanced software for biomolecular NMR spectroscopy"
+  authors:
+    - family-names: Lee
+      given-names: Woonghee
+    - family-names: Tonelli
+      given-names: Marco
+    - family-names: Markley
+      given-names: John L.
+  journal: "Bioinformatics"
+  year: 2015
+  volume: 31
+  issue: 8
+  start: 1325
+  end: 1327
+  doi: "10.1093/bioinformatics/btu830"
