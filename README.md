@@ -10,7 +10,7 @@ Each release is a single archive for 64-bit Linux, with its own bundled Python 2
 - [NMRFAM-Sparky 1.470 (Sparky 3.190), for older Linux systems](https://github.com/UW-NMRFAM/NMRFAM-SPARKY-releases/releases/tag/v3.190)
 - [All releases](https://github.com/UW-NMRFAM/NMRFAM-SPARKY-releases/releases)
 
-On macOS and Windows, we recommend using NMRFAM-Sparky through [NMRbox](https://nmrbox.org).
+On Windows, you can install NMRFAM-Sparky in the Windows Subsystem for Linux (see [Windows (WSL)](#windows-wsl) below). On macOS, we recommend using NMRFAM-Sparky through [NMRbox](https://nmrbox.org).
 
 ### Which version do I need?
 
@@ -27,6 +27,14 @@ To check your system, run `cat /etc/os-release`.
 
 - 64-bit Linux (see the table above)
 - `sudo` permissions
+
+### Windows (WSL)
+
+NMRFAM-Sparky runs in the [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/windows/wsl/install), with Ubuntu as the Linux system. Its windows open on your Windows desktop through WSLg, the part of WSL that displays Linux programs. WSLg needs Windows 11 or Windows 10 build 19044 or later, and WSL 2, which is the default for new installations. See Microsoft's [Run Linux GUI apps with WSL](https://learn.microsoft.com/windows/wsl/tutorials/gui-apps) for details.
+
+1. If you don't have WSL yet, open PowerShell as administrator, run `wsl --install`, and restart Windows. This installs Ubuntu. If you already have WSL, run `wsl --update` instead, so that it includes WSLg.
+2. Open Ubuntu from the Start menu and follow the [installation](#installation) steps below inside it. A new Ubuntu installation is current, so use Sparky 3.196.
+3. Files you download with your Windows web browser are in `/mnt/c/Users/<your Windows user name>/Downloads` inside Ubuntu.
 
 ## Installation
 
